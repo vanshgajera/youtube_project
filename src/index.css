@@ -50,8 +50,8 @@ a {
   text-transform: capitalize;
   display: flex;
   align-items: center;
-  justify-content: start;
-  cursor:pointer;
+  justify-content: flex-start;
+  cursor: pointer;
   background: transparent;
   outline: none;
   border: none;
